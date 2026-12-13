@@ -1,0 +1,86 @@
+{
+    "data": {
+        "CertifyVuln": [
+            {
+                "id": "certify_vulns:01a2711c-4686-7ee7-aab3-88e61d2fb722",
+                "package": {
+                    "type": "npm",
+                    "namespaces": [
+                        {
+                            "namespace": "",
+                            "names": [
+                                {
+                                    "name": "bear-provenance-integ",
+                                    "versions": [
+                                        {
+                                            "version": "1.0.0",
+                                            "purl": "pkg:npm/bear-provenance-integ@1.0.0"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "vulnerability": {
+                    "type": "osv",
+                    "vulnerabilityIDs": [
+                        {
+                            "vulnerabilityID": "debian-cve-2021-30521"
+                        }
+                    ]
+                },
+                "metadata": {
+                    "timeScanned": "2026-12-13T20:30:54.004217Z",
+                    "dbUri": "https://osv.dev",
+                    "dbVersion": "unversioned public API snapshot",
+                    "scannerUri": "https://api.osv.dev/v1/querybatch",
+                    "scannerVersion": "v1",
+                    "origin": "https://api.osv.dev/v1/querybatch",
+                    "collector": "bear-pilot/0.1.0",
+                    "documentRef": "sha256:46ec785a7f1537aba3fed09b6a46cf13ee74557c66c32a5f11a9262e630b2ab6"
+                }
+            },
+            {
+                "id": "certify_vulns:01a2711c-4686-7ee8-bce4-1061888ef66d",
+                "package": {
+                    "type": "npm",
+                    "namespaces": [
+                        {
+                            "namespace": "",
+                            "names": [
+                                {
+                                    "name": "bear-provenance-integ",
+                                    "versions": [
+                                        {
+                                            "version": "1.0.0",
+                                            "purl": "pkg:npm/bear-provenance-integ@1.0.0"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "vulnerability": {
+                    "type": "osv",
+                    "vulnerabilityIDs": [
+                        {
+                            "vulnerabilityID": "debian-cve-2024-6989"
+                        }
+                    ]
+                },
+                "metadata": {
+                    "timeScanned": "2026-12-13T20:31:00.067096Z",
+                    "dbUri": "https://osv.dev",
+                    "dbVersion": "unversioned public API snapshot",
+                    "scannerUri": "https://api.osv.dev/v1/querybatch",
+                    "scannerVersion": "v1",
+                    "origin": "https://api.osv.dev/v1/querybatch",
+                    "collector": "bear-pilot/0.1.0",
+                    "documentRef": "sha256:e2adfdbdea1bbc43daa6bb4cb730cdf982441093b2070c0584a3cd078e80225c"
+                }
+            }
+        ]
+    }
+}

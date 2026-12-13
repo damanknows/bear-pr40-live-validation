@@ -1,0 +1,647 @@
+Commit: e6e322d537c00ca1d0fdfc55d62ed509087bc4ba
+Branch: feature/depth-stratified-risk
+Python 3.14.10
+Linux 7.3.8-1-cachyos x86_64 GNU/Linux
+
+$ python3 -m unittest discover -s research/inherited-risk -p 'test_*.py' -v
+test_http_200_graphql_error_is_not_success (test_guac.GraphQLErrors.test_http_200_graphql_error_is_not_success) ... ok
+test_ambiguous_or_inferred_mappings_cannot_produce_has_source_at_or_scorecard_verification (test_guac.GuacDatasetAndSbomRobustness.test_ambiguous_or_inferred_mappings_cannot_produce_has_source_at_or_scorecard_verification) ... ok
+test_has_source_at_input_enforces_exact_64_hex_sha256_and_normalizes_case (test_guac.GuacDatasetAndSbomRobustness.test_has_source_at_input_enforces_exact_64_hex_sha256_and_normalizes_case) ... ok
+test_inferred_or_legacy_mapped_without_verified_provenance_does_not_fail_unrelated_verified_ingest (test_guac.GuacDatasetAndSbomRobustness.test_inferred_or_legacy_mapped_without_verified_provenance_does_not_fail_unrelated_verified_ingest) ... ok
+test_ingest_isolates_malformed_records_and_leftover_edges_and_passes_valid_control (test_guac.GuacDatasetAndSbomRobustness.test_ingest_isolates_malformed_records_and_leftover_edges_and_passes_valid_control) ... ok
+test_ingest_rejects_invalid_top_level_and_handles_empty_valid_dataset (test_guac.GuacDatasetAndSbomRobustness.test_ingest_rejects_invalid_top_level_and_handles_empty_valid_dataset) ... ok
+test_ingest_writes_utf8_lf_log_and_resolves_windows_guacone_path (test_guac.GuacDatasetAndSbomRobustness.test_ingest_writes_utf8_lf_log_and_resolves_windows_guacone_path) ... ok
+test_joined_sbom_normalizes_pypi_preserves_original_and_separates_qualifiers (test_guac.GuacDatasetAndSbomRobustness.test_joined_sbom_normalizes_pypi_preserves_original_and_separates_qualifiers) ... ok
+test_joined_sbom_schema_validation_and_malformed_record_isolation (test_guac.GuacDatasetAndSbomRobustness.test_joined_sbom_schema_validation_and_malformed_record_isolation) ... ok
+test_repository_identity_validation_rejects_malformed_and_preserves_valid (test_guac.GuacDatasetAndSbomRobustness.test_repository_identity_validation_rejects_malformed_and_preserves_valid) ... ok
+test_usable_project_edges_validates_graph_nodes_consistently_with_pilot (test_guac.GuacDatasetAndSbomRobustness.test_usable_project_edges_validates_graph_nodes_consistently_with_pilot) ... ok
+test_available_unobserved_artifact_is_labelled_syft_observed_false (test_guac.JoinedSBOM.test_available_unobserved_artifact_is_labelled_syft_observed_false) ... ok
+test_duplicate_edges_from_shared_roots_are_deduplicated (test_guac.JoinedSBOM.test_duplicate_edges_from_shared_roots_are_deduplicated) ... ok
+test_joined_sbom_enriches_mixed_case_and_scoped_npm_and_handles_edge_cases (test_guac.JoinedSBOM.test_joined_sbom_enriches_mixed_case_and_scoped_npm_and_handles_edge_cases) ... ok
+test_joined_sbom_isolates_conflicting_duplicate_root_edges (test_guac.JoinedSBOM.test_joined_sbom_isolates_conflicting_duplicate_root_edges) ... ok
+test_registry_alias_keeps_graph_identity_and_observed_identity (test_guac.JoinedSBOM.test_registry_alias_keeps_graph_identity_and_observed_identity) ... ok
+test_unavailable_artifact_does_not_claim_syft_observation (test_guac.JoinedSBOM.test_unavailable_artifact_does_not_claim_syft_observation) ... ok
+test_ingest_attaches_per_advisory_provenance_and_includes_incomplete_findings (test_guac.OsvAdvisoryProvenance.test_ingest_attaches_per_advisory_provenance_and_includes_incomplete_findings) ... ok
+test_ingest_skips_invalid_advisory_evidence_deduplicates_and_tracks_diagnostics (test_guac.OsvAdvisoryProvenance.test_ingest_skips_invalid_advisory_evidence_deduplicates_and_tracks_diagnostics) ... ok
+test_ingest_when_all_advisories_skipped_or_attested_missing_from_guac (test_guac.OsvAdvisoryProvenance.test_ingest_when_all_advisories_skipped_or_attested_missing_from_guac) ... ok
+test_osv_advisory_evidence_and_scan_metadata_validation (test_guac.OsvAdvisoryProvenance.test_osv_advisory_evidence_and_scan_metadata_validation) ... ok
+test_failed_verification_writes_partial_diagnostics_and_handles_malformed_graphql (test_guac.PackageAndScorecardInputs.test_failed_verification_writes_partial_diagnostics_and_handles_malformed_graphql) ... ok
+test_grouped_backend_records_and_multiple_simultaneous_failures_remain_consistent (test_guac.PackageAndScorecardInputs.test_grouped_backend_records_and_multiple_simultaneous_failures_remain_consistent) ... ok
+test_guac_package_input_normalizes_scoped_npm_namespace_and_preserves_version (test_guac.PackageAndScorecardInputs.test_guac_package_input_normalizes_scoped_npm_namespace_and_preserves_version) ... ok
+test_ingest_skips_undated_scorecards_and_records_verification_counts (test_guac.PackageAndScorecardInputs.test_ingest_skips_undated_scorecards_and_records_verification_counts) ... ok
+test_nanosecond_timestamp_precision_and_strict_git_source_type (test_guac.PackageAndScorecardInputs.test_nanosecond_timestamp_precision_and_strict_git_source_type) ... ok
+test_scorecard_input_requires_valid_scan_date_and_enforces_check_bounds (test_guac.PackageAndScorecardInputs.test_scorecard_input_requires_valid_scan_date_and_enforces_check_bounds) ... ok
+test_unmapped_scorecard_repository_does_not_crash_and_is_reported (test_guac.PackageAndScorecardInputs.test_unmapped_scorecard_repository_does_not_crash_and_is_reported) ... ok
+test_unrelated_has_source_at_records_with_same_count_fail_verification (test_guac.PackageAndScorecardInputs.test_unrelated_has_source_at_records_with_same_count_fail_verification) ... ok
+test_unrelated_or_wrong_timestamp_scorecard_records_fail_verification (test_guac.PackageAndScorecardInputs.test_unrelated_or_wrong_timestamp_scorecard_records_fail_verification) ... ok
+test_depth_keys_are_sorted_numerically_in_serialized_json (test_pilot.Analysis.test_depth_keys_are_sorted_numerically_in_serialized_json) ... ok
+test_depth_limit_excludes_indirect_signal (test_pilot.Analysis.test_depth_limit_excludes_indirect_signal) ... ok
+test_depth_metrics_match_aggregate_metrics (test_pilot.Analysis.test_depth_metrics_match_aggregate_metrics) ... ok
+test_depth_stratification_respects_max_depth (test_pilot.Analysis.test_depth_stratification_respects_max_depth) ... ok
+test_depth_stratification_separates_direct_and_transitive (test_pilot.Analysis.test_depth_stratification_separates_direct_and_transitive) ... ok
+test_duplicate_roots_with_conflicting_graphs_are_reported_explicitly (test_pilot.Analysis.test_duplicate_roots_with_conflicting_graphs_are_reported_explicitly) ... ok
+test_export_handles_scorecard_check_without_score (test_pilot.Analysis.test_export_handles_scorecard_check_without_score) ... ok
+test_legacy_false_for_unavailable_artifact_is_treated_as_unknown (test_pilot.Analysis.test_legacy_false_for_unavailable_artifact_is_treated_as_unknown) ... ok
+test_max_depth_filters_scorecard_check_summary (test_pilot.Analysis.test_max_depth_filters_scorecard_check_summary) ... ok
+test_missing_dependency_graph_is_distinct_from_empty_graph (test_pilot.Analysis.test_missing_dependency_graph_is_distinct_from_empty_graph) ... ok
+test_ok_status_with_no_nodes_is_treated_as_unavailable (test_pilot.Analysis.test_ok_status_with_no_nodes_is_treated_as_unavailable) ... ok
+test_partial_graph_is_excluded_from_sensitivity_denominator (test_pilot.Analysis.test_partial_graph_is_excluded_from_sensitivity_denominator) ... ok
+test_root_advisory_is_not_counted_as_inherited_risk (test_pilot.Analysis.test_root_advisory_is_not_counted_as_inherited_risk) ... ok
+test_scorecard_checks_null_missing_empty_and_malformed_do_not_crash (test_pilot.Analysis.test_scorecard_checks_null_missing_empty_and_malformed_do_not_crash) ... ok
+test_shared_observed_signals_deduplicates_duplicate_roots_deterministically (test_pilot.Analysis.test_shared_observed_signals_deduplicates_duplicate_roots_deterministically) ... ok
+test_single_root_signal_is_not_labelled_shared (test_pilot.Analysis.test_single_root_signal_is_not_labelled_shared) ... ok
+test_syft_observation_distinguishes_all_three_states (test_pilot.Analysis.test_syft_observation_distinguishes_all_three_states) ... ok
+test_threshold_sensitivity_reports_partial_and_unavailable_graph_roots (test_pilot.Analysis.test_threshold_sensitivity_reports_partial_and_unavailable_graph_roots) ... ok
+test_unavailable_artifact_is_not_counted_as_syft_unobserved (test_pilot.Analysis.test_unavailable_artifact_is_not_counted_as_syft_unobserved) ... ok
+test_unavailable_graph_aggregates_do_not_treat_missing_as_clean (test_pilot.Analysis.test_unavailable_graph_aggregates_do_not_treat_missing_as_clean) ... ok
+test_unknown_is_not_low_score_or_no_advisory (test_pilot.Analysis.test_unknown_is_not_low_score_or_no_advisory) ... ok
+test_unreachable_node_excluded_from_scorecard_check_summary_without_max_depth (test_pilot.Analysis.test_unreachable_node_excluded_from_scorecard_check_summary_without_max_depth) ... ok
+test_detects_modified_truncated_missing_and_invalid_manifests (test_pilot.ArtifactIntegritySha512.test_detects_modified_truncated_missing_and_invalid_manifests) ... ok
+test_sha512_file_hashes_large_payload_incrementally (test_pilot.ArtifactIntegritySha512.test_sha512_file_hashes_large_payload_incrementally) ... ok
+test_valid_manifest_export_and_verify_cli_preserve_sha256_provenance (test_pilot.ArtifactIntegritySha512.test_valid_manifest_export_and_verify_cli_preserve_sha256_provenance) ... ok
+test_export_writes_utf8_and_lf_outputs (test_pilot.EncodingAndLineEndings.test_export_writes_utf8_and_lf_outputs) ... ok
+test_read_json_rejects_invalid_utf8_bytes_explicitly (test_pilot.EncodingAndLineEndings.test_read_json_rejects_invalid_utf8_bytes_explicitly) ... ok
+test_report_and_analysis_use_utf8_and_lf_with_non_ascii (test_pilot.EncodingAndLineEndings.test_report_and_analysis_use_utf8_and_lf_with_non_ascii) ... ok
+test_resolve_executable_and_collect_subprocess_encoding (test_pilot.EncodingAndLineEndings.test_resolve_executable_and_collect_subprocess_encoding) ... {
+  "package_versions_returned": 2,
+  "expected_package_versions": 2,
+  "skipped_packages": 0,
+  "dependency_attestations": 0,
+  "expected_distinct_edges": 0,
+  "conflicting_project_roots": 0,
+  "source_associations": 1,
+  "expected_source_associations": 1,
+  "verified_source_associations": 1,
+  "missing_source_associations": 0,
+  "skipped_source_associations": 0,
+  "excluded_inferred_mappings": 1,
+  "scorecards": 1,
+  "expected_scorecards": 1,
+  "verified_scorecards": 1,
+  "missing_scorecards": 0,
+  "candidate_scorecards": 1,
+  "skipped_scorecards": 0,
+  "unmapped_scorecards": 0,
+  "vulnerability_attestations": 0,
+  "candidate_positive_osv_matches": 0,
+  "attested_positive_osv_matches": 0,
+  "expected_positive_osv_matches": 0,
+  "verified_positive_osv_matches": 0,
+  "missing_positive_osv_matches": 0,
+  "skipped_vulnerability_attestations": 0
+}
+{
+  "package_versions_returned": 2,
+  "expected_package_versions": 2,
+  "skipped_packages": 0,
+  "dependency_attestations": 1,
+  "expected_distinct_edges": 1,
+  "conflicting_project_roots": 0,
+  "source_associations": 1,
+  "expected_source_associations": 1,
+  "verified_source_associations": 1,
+  "missing_source_associations": 0,
+  "skipped_source_associations": 0,
+  "excluded_inferred_mappings": 0,
+  "scorecards": 1,
+  "expected_scorecards": 1,
+  "verified_scorecards": 1,
+  "missing_scorecards": 0,
+  "candidate_scorecards": 1,
+  "skipped_scorecards": 0,
+  "unmapped_scorecards": 0,
+  "vulnerability_attestations": 1,
+  "candidate_positive_osv_matches": 1,
+  "attested_positive_osv_matches": 1,
+  "expected_positive_osv_matches": 1,
+  "verified_positive_osv_matches": 1,
+  "missing_positive_osv_matches": 0,
+  "skipped_vulnerability_attestations": 0
+}
+{
+  "package_versions_returned": 0,
+  "expected_package_versions": 0,
+  "skipped_packages": 0,
+  "dependency_attestations": 0,
+  "expected_distinct_edges": 0,
+  "conflicting_project_roots": 0,
+  "source_associations": 0,
+  "expected_source_associations": 0,
+  "verified_source_associations": 0,
+  "missing_source_associations": 0,
+  "skipped_source_associations": 0,
+  "excluded_inferred_mappings": 0,
+  "scorecards": 0,
+  "expected_scorecards": 0,
+  "verified_scorecards": 0,
+  "missing_scorecards": 0,
+  "candidate_scorecards": 0,
+  "skipped_scorecards": 0,
+  "unmapped_scorecards": 0,
+  "vulnerability_attestations": 0,
+  "candidate_positive_osv_matches": 0,
+  "attested_positive_osv_matches": 0,
+  "expected_positive_osv_matches": 0,
+  "verified_positive_osv_matches": 0,
+  "missing_positive_osv_matches": 0,
+  "skipped_vulnerability_attestations": 0
+}
+{
+  "package_versions_returned": 0,
+  "expected_package_versions": 0,
+  "skipped_packages": 0,
+  "dependency_attestations": 0,
+  "expected_distinct_edges": 0,
+  "conflicting_project_roots": 0,
+  "source_associations": 0,
+  "expected_source_associations": 0,
+  "verified_source_associations": 0,
+  "missing_source_associations": 0,
+  "skipped_source_associations": 0,
+  "excluded_inferred_mappings": 0,
+  "scorecards": 0,
+  "expected_scorecards": 0,
+  "verified_scorecards": 0,
+  "missing_scorecards": 0,
+  "candidate_scorecards": 0,
+  "skipped_scorecards": 0,
+  "unmapped_scorecards": 0,
+  "vulnerability_attestations": 0,
+  "candidate_positive_osv_matches": 0,
+  "attested_positive_osv_matches": 0,
+  "expected_positive_osv_matches": 0,
+  "verified_positive_osv_matches": 0,
+  "missing_positive_osv_matches": 0,
+  "skipped_vulnerability_attestations": 0
+}
+{
+  "package_versions_returned": 4,
+  "expected_package_versions": 4,
+  "skipped_packages": 0,
+  "dependency_attestations": 0,
+  "expected_distinct_edges": 0,
+  "conflicting_project_roots": 0,
+  "source_associations": 4,
+  "expected_source_associations": 4,
+  "verified_source_associations": 4,
+  "missing_source_associations": 0,
+  "skipped_source_associations": 0,
+  "excluded_inferred_mappings": 0,
+  "scorecards": 1,
+  "expected_scorecards": 1,
+  "verified_scorecards": 1,
+  "missing_scorecards": 0,
+  "candidate_scorecards": 1,
+  "skipped_scorecards": 0,
+  "unmapped_scorecards": 0,
+  "vulnerability_attestations": 4,
+  "candidate_positive_osv_matches": 4,
+  "attested_positive_osv_matches": 4,
+  "expected_positive_osv_matches": 4,
+  "verified_positive_osv_matches": 4,
+  "missing_positive_osv_matches": 0,
+  "skipped_vulnerability_attestations": 0
+}
+{
+  "package_versions_returned": 2,
+  "expected_package_versions": 2,
+  "skipped_packages": 0,
+  "dependency_attestations": 0,
+  "expected_distinct_edges": 0,
+  "conflicting_project_roots": 0,
+  "source_associations": 1,
+  "expected_source_associations": 2,
+  "verified_source_associations": 2,
+  "missing_source_associations": 0,
+  "skipped_source_associations": 0,
+  "excluded_inferred_mappings": 0,
+  "scorecards": 2,
+  "expected_scorecards": 1,
+  "verified_scorecards": 1,
+  "missing_scorecards": 0,
+  "candidate_scorecards": 1,
+  "skipped_scorecards": 0,
+  "unmapped_scorecards": 0,
+  "vulnerability_attestations": 0,
+  "candidate_positive_osv_matches": 0,
+  "attested_positive_osv_matches": 0,
+  "expected_positive_osv_matches": 0,
+  "verified_positive_osv_matches": 0,
+  "missing_positive_osv_matches": 0,
+  "skipped_vulnerability_attestations": 0
+}
+{
+  "package_versions_returned": 3,
+  "expected_package_versions": 3,
+  "skipped_packages": 0,
+  "dependency_attestations": 0,
+  "expected_distinct_edges": 0,
+  "conflicting_project_roots": 0,
+  "source_associations": 3,
+  "expected_source_associations": 3,
+  "verified_source_associations": 3,
+  "missing_source_associations": 0,
+  "skipped_source_associations": 0,
+  "excluded_inferred_mappings": 0,
+  "scorecards": 1,
+  "expected_scorecards": 1,
+  "verified_scorecards": 1,
+  "missing_scorecards": 0,
+  "candidate_scorecards": 3,
+  "skipped_scorecards": 2,
+  "unmapped_scorecards": 0,
+  "vulnerability_attestations": 0,
+  "candidate_positive_osv_matches": 0,
+  "attested_positive_osv_matches": 0,
+  "expected_positive_osv_matches": 0,
+  "verified_positive_osv_matches": 0,
+  "missing_positive_osv_matches": 0,
+  "skipped_vulnerability_attestations": 0
+}
+{
+  "package_versions_returned": 1,
+  "expected_package_versions": 1,
+  "skipped_packages": 0,
+  "dependency_attestations": 0,
+  "expected_distinct_edges": 0,
+  "conflicting_project_roots": 0,
+  "source_associations": 1,
+  "expected_source_associations": 1,
+  "verified_source_associations": 1,
+  "missing_source_associations": 0,
+  "skipped_source_associations": 0,
+  "excluded_inferred_mappings": 0,
+  "scorecards": 1,
+  "expected_scorecards": 1,
+  "verified_scorecards": 1,
+  "missing_scorecards": 0,
+  "candidate_scorecards": 3,
+  "skipped_scorecards": 2,
+  "unmapped_scorecards": 2,
+  "vulnerability_attestations": 0,
+  "candidate_positive_osv_matches": 0,
+  "attested_positive_osv_matches": 0,
+  "expected_positive_osv_matches": 0,
+  "verified_positive_osv_matches": 0,
+  "missing_positive_osv_matches": 0,
+  "skipped_vulnerability_attestations": 0
+}
+{
+  "failures": [],
+  "manifest": "/tmp/tmpuqdvchk8/dst/artifact-integrity.json",
+  "results": [
+    {
+      "algorithm": "sha512",
+      "artifact": "analysis.json",
+      "digest": "5879cb3f2a80a4b33694ad5dc6dda40ed94dffad39a79a78d81089544f1897e5aff0aabe82de6f0679c3ba929dbac31a4ee446f145f1a46bb94e01596792f558",
+      "size_bytes": 7687,
+      "status": "verified"
+    },
+    {
+      "algorithm": "sha512",
+      "artifact": "dataset.json",
+      "digest": "e2ec4346817399aedaff16545959d24459a48bb36556a239f763aecb1e0a3e14bead7b8d900437b8d3ad766b2c42ef005c2d25e597b0d498d05c4ea42c240afd",
+      "size_bytes": 463,
+      "status": "verified"
+    },
+    {
+      "algorithm": "sha512",
+      "artifact": "report.txt",
+      "digest": "e16ff081c34e5abc81ba50f0525b832c6eaed2d679f16c271f7149495b3cde4bd00e875b81a0211f4a8e094629f8d68551bb7f25cd710d96326d4561ac93d5b7",
+      "size_bytes": 1187,
+      "status": "verified"
+    }
+  ],
+  "status": "verified",
+  "verified": true
+}
+Collecting graph: pkg:pypi/example@1.0
+Collecting distribution metadata: 1 package versions
+Saved 1 graphs, 1 package versions, 0 repository lookups
+ok
+test_write_json_and_read_json_use_utf8_and_lf (test_pilot.EncodingAndLineEndings.test_write_json_and_read_json_use_utf8_and_lf) ... ok
+test_write_text_utf8_normalizes_newlines_and_supports_unicode_space_paths (test_pilot.EncodingAndLineEndings.test_write_text_utf8_normalizes_newlines_and_supports_unicode_space_paths) ... ok
+test_example_dataset_replays_offline_without_network (test_pilot.FixtureCurrency.test_example_dataset_replays_offline_without_network) ... ok
+test_fixture_catalog_provenance_checked_in_files_and_schema_currency (test_pilot.FixtureCurrency.test_fixture_catalog_provenance_checked_in_files_and_schema_currency) ... ok
+test_readme_references_valid_files_subcommands_and_depsdev_timeline (test_pilot.FixtureCurrency.test_readme_references_valid_files_subcommands_and_depsdev_timeline) ... ok
+test_collect_isolates_empty_or_malformed_graphs_without_aborting (test_pilot.Graphs.test_collect_isolates_empty_or_malformed_graphs_without_aborting) ... Collecting graph: pkg:pypi/emptyroot@1.0
+Collecting graph: pkg:pypi/malformed@1.0
+Collecting graph: pkg:pypi/missingfields@1.0
+Collecting graph: pkg:pypi/goodroot@1.0
+Collecting graph: pkg:pypi/leafroot@1.0
+Collecting distribution metadata: 3 package versions
+Saved 5 graphs, 3 package versions, 0 repository lookups
+ok
+test_collect_narrows_graph_exception_handling_to_value_error (test_pilot.Graphs.test_collect_narrows_graph_exception_handling_to_value_error) ... Collecting graph: pkg:pypi/badroot@1.0
+ok
+test_collect_skips_duplicate_identical_sample_roots (test_pilot.Graphs.test_collect_skips_duplicate_identical_sample_roots) ... Collecting graph: pkg:pypi/requests@1.0
+Collecting distribution metadata: 1 package versions
+Saved 1 graphs, 1 package versions, 0 repository lookups
+ok
+test_cycles_terminate_with_shortest_depth (test_pilot.Graphs.test_cycles_terminate_with_shortest_depth) ... ok
+test_malformed_and_missing_graph_fields_raise_value_error (test_pilot.Graphs.test_malformed_and_missing_graph_fields_raise_value_error) ... ok
+test_negative_and_boolean_indices_are_rejected (test_pilot.Graphs.test_negative_and_boolean_indices_are_rejected) ... ok
+test_shared_child_direct_from_root_has_depth_one (test_pilot.Graphs.test_shared_child_direct_from_root_has_depth_one) ... ok
+test_unreachable_and_error_nodes_make_graph_partial (test_pilot.Graphs.test_unreachable_and_error_nodes_make_graph_partial) ... ok
+test_wrong_release_is_rejected (test_pilot.Graphs.test_wrong_release_is_rejected) ... ok
+test_cache_keys_isolate_headers_versions_and_track_stale_or_failed_entries (test_pilot.HTTPReliability.test_cache_keys_isolate_headers_versions_and_track_stale_or_failed_entries) ... /usr/lib/python3.14/tempfile.py:538: ResourceWarning: Implicitly cleaning up <HTTPError 503: 'err'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+/usr/lib/python3.14/tempfile.py:538: ResourceWarning: Implicitly cleaning up <HTTPError 500: 'err'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+ok
+test_corrupted_cache_metadata_recovers_with_fresh_fetch_and_records_diagnostics (test_pilot.HTTPReliability.test_corrupted_cache_metadata_recovers_with_fresh_fetch_and_records_diagnostics) ... ok
+test_redirects_validate_scheme_host_and_limit_while_recording_chain (test_pilot.HTTPReliability.test_redirects_validate_scheme_host_and_limit_while_recording_chain) ... ok
+test_retries_respect_retry_after_stop_on_auth_and_classify_timeout_and_bad_json (test_pilot.HTTPReliability.test_retries_respect_retry_after_stop_on_auth_and_classify_timeout_and_bad_json) ... /usr/lib/python3.14/tempfile.py:538: ResourceWarning: Implicitly cleaning up <HTTPError 429: 'Too Many Requests'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+/usr/lib/python3.14/tempfile.py:538: ResourceWarning: Implicitly cleaning up <HTTPError 403: 'Forbidden'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+ok
+test_ssrf_blocks_initial_and_redirect_private_loopback_link_local_dns_and_unapproved_hosts (test_pilot.HTTPReliability.test_ssrf_blocks_initial_and_redirect_private_loopback_link_local_dns_and_unapproved_hosts) ... ok
+test_canonical_syft_purl_normalizes_npm_casing_only (test_pilot.Identities.test_canonical_syft_purl_normalizes_npm_casing_only) ... ok
+test_collect_observes_mixed_case_npm_syft_purl (test_pilot.Identities.test_collect_observes_mixed_case_npm_syft_purl) ... Collecting graph: pkg:npm/jsonstream@1.3.5
+Collecting distribution metadata: 4 package versions
+Saved 1 graphs, 4 package versions, 0 repository lookups
+ok
+test_collect_sends_registry_names_to_osv_while_preserving_canonical_purls (test_pilot.Identities.test_collect_sends_registry_names_to_osv_while_preserving_canonical_purls) ... Collecting graph: pkg:npm/haraka@2.8.8
+Collecting distribution metadata: 4 package versions
+Saved 1 graphs, 4 package versions, 0 repository lookups
+ok
+test_collect_uses_original_npm_casing_for_deps_dev_urls (test_pilot.Identities.test_collect_uses_original_npm_casing_for_deps_dev_urls) ... Collecting graph: pkg:npm/jsonstream@1.3.5
+Collecting distribution metadata: 1 package versions
+Saved 1 graphs, 1 package versions, 0 repository lookups
+ok
+test_conflicting_repository_metadata_stays_ambiguous (test_pilot.Identities.test_conflicting_repository_metadata_stays_ambiguous) ... ok
+test_dependency_url_handles_lowercase_npm_name (test_pilot.Identities.test_dependency_url_handles_lowercase_npm_name) ... ok
+test_dependency_url_preserves_capitalized_npm_name (test_pilot.Identities.test_dependency_url_preserves_capitalized_npm_name) ... ok
+test_dependency_url_preserves_non_npm_canonicalization (test_pilot.Identities.test_dependency_url_preserves_non_npm_canonicalization) ... ok
+test_dependency_url_preserves_scoped_npm_casing_and_url_encoding (test_pilot.Identities.test_dependency_url_preserves_scoped_npm_casing_and_url_encoding) ... ok
+test_issue_tracker_is_not_a_source_repository (test_pilot.Identities.test_issue_tracker_is_not_a_source_repository) ... ok
+test_osv_query_uses_original_registry_name_and_ecosystem (test_pilot.Identities.test_osv_query_uses_original_registry_name_and_ecosystem) ... ok
+test_pypi_names_normalize_without_changing_version (test_pilot.Identities.test_pypi_names_normalize_without_changing_version) ... ok
+test_scoped_npm_and_version_encoding (test_pilot.Identities.test_scoped_npm_and_version_encoding) ... ok
+test_malformed_graphs_and_null_or_missing_packages_are_isolated (test_pilot.ImportedDatasetRobustness.test_malformed_graphs_and_null_or_missing_packages_are_isolated) ... ok
+test_npm_root_permutations_produce_byte_identical_analysis (test_pilot.ImportedDatasetRobustness.test_npm_root_permutations_produce_byte_identical_analysis) ... ok
+test_sample_syft_and_export_validation_and_optional_nulls (test_pilot.ImportedDatasetRobustness.test_sample_syft_and_export_validation_and_optional_nulls) ... ok
+test_top_level_schema_validation_distinguishes_empty_from_invalid (test_pilot.ImportedDatasetRobustness.test_top_level_schema_validation_distinguishes_empty_from_invalid) ... ok
+test_valid_osv_record_and_weak_shared_reject_malformed_osv_without_clean_fallback (test_pilot.ImportedDatasetRobustness.test_valid_osv_record_and_weak_shared_reject_malformed_osv_without_clean_fallback) ... ok
+test_finding3_ecosystem_identity_empty_ok_graph_and_scorecard_coverage_scope (test_pilot.MethodologyAndDenominators.test_finding3_ecosystem_identity_empty_ok_graph_and_scorecard_coverage_scope) ... ok
+test_permutation_of_nodes_edges_and_roots_preserves_methodology_metrics (test_pilot.MethodologyAndDenominators.test_permutation_of_nodes_edges_and_roots_preserves_methodology_metrics) ... ok
+test_separates_observations_unique_versions_packages_unknowns_and_exclusions (test_pilot.MethodologyAndDenominators.test_separates_observations_unique_versions_packages_unknowns_and_exclusions) ... ok
+test_collect_isolates_osv_item_failures_in_100_package_batch (test_pilot.MissingData.test_collect_isolates_osv_item_failures_in_100_package_batch) ... Collecting graph: pkg:pypi/root@1.0
+Collecting distribution metadata: 100 package versions
+Saved 1 graphs, 100 package versions, 0 repository lookups
+ok
+test_empty_successful_osv_result_is_distinct_from_error (test_pilot.MissingData.test_empty_successful_osv_result_is_distinct_from_error) ... ok
+test_invalid_json_is_not_a_success (test_pilot.MissingData.test_invalid_json_is_not_a_success) ... ok
+test_osv_batch_entries_isolates_paginated_error_and_malformed_items (test_pilot.MissingData.test_osv_batch_entries_isolates_paginated_error_and_malformed_items) ... ok
+test_truncated_paginated_and_wrong_length_results_are_unknown (test_pilot.MissingData.test_truncated_paginated_and_wrong_length_results_are_unknown) ... ok
+test_valid_osv_entry_rejects_falsy_errors_and_blank_vuln_ids (test_pilot.MissingData.test_valid_osv_entry_rejects_falsy_errors_and_blank_vuln_ids) ... ok
+test_zero_score_is_valid_but_missing_and_negative_are_not (test_pilot.MissingData.test_zero_score_is_valid_but_missing_and_negative_are_not) ... ok
+test_accepts_package_specific_root_such_as_node (test_pilot.NpmArchiveRoots.test_accepts_package_specific_root_such_as_node) ... ok
+test_accepts_standard_package_root (test_pilot.NpmArchiveRoots.test_accepts_standard_package_root) ... ok
+test_rejects_missing_or_multiple_manifests (test_pilot.NpmArchiveRoots.test_rejects_missing_or_multiple_manifests) ... ok
+test_rejects_multiple_top_level_roots (test_pilot.NpmArchiveRoots.test_rejects_multiple_top_level_roots) ... ok
+test_rejects_non_regular_file_manifest (test_pilot.NpmArchiveRoots.test_rejects_non_regular_file_manifest) ... ok
+test_rejects_unsafe_member_paths (test_pilot.NpmArchiveRoots.test_rejects_unsafe_member_paths) ... ok
+test_analyze_and_export_preserve_incomplete_results_and_strip_requests (test_pilot.OsvBatchPagination.test_analyze_and_export_preserve_incomplete_results_and_strip_requests) ... ok
+test_duplicate_advisories_and_three_page_partial_retain_first_seen_and_last_ok_evidence (test_pilot.OsvBatchPagination.test_duplicate_advisories_and_three_page_partial_retain_first_seen_and_last_ok_evidence) ... ok
+test_malformed_continuation_responses_preserve_page_one_and_partial_ids (test_pilot.OsvBatchPagination.test_malformed_continuation_responses_preserve_page_one_and_partial_ids) ... ok
+test_mixed_case_and_scoped_npm_initial_and_continuation_use_osv_query (test_pilot.OsvBatchPagination.test_mixed_case_and_scoped_npm_initial_and_continuation_use_osv_query) ... Collecting graph: pkg:npm/haraka@2.8.8
+Collecting distribution metadata: 4 package versions
+Saved 1 graphs, 4 package versions, 0 repository lookups
+ok
+test_one_paginated_query_and_non_paginated_record_shape (test_pilot.OsvBatchPagination.test_one_paginated_query_and_non_paginated_record_shape) ... ok
+test_page_two_failure_preserves_page_one_as_primary_and_advisory_evidence (test_pilot.OsvBatchPagination.test_page_two_failure_preserves_page_one_as_primary_and_advisory_evidence) ... ok
+test_token_cycles_and_max_page_limit (test_pilot.OsvBatchPagination.test_token_cycles_and_max_page_limit) ... ok
+test_artifact_metadata_handles_timeout_partial_unsupported_and_valid_pypi_wheel (test_pilot.PyPIWheelMetadata.test_artifact_metadata_handles_timeout_partial_unsupported_and_valid_pypi_wheel) ... ok
+test_rejects_invalid_zip_missing_nested_oversized_traversal_symlink_entries_and_mismatch (test_pilot.PyPIWheelMetadata.test_rejects_invalid_zip_missing_nested_oversized_traversal_symlink_entries_and_mismatch) ... ok
+test_valid_wheel_extracts_bounded_metadata_without_executing_code (test_pilot.PyPIWheelMetadata.test_valid_wheel_extracts_bounded_metadata_without_executing_code) ... ok
+test_canonical_github_repo_normalizes_variants_and_rejects_malformed (test_pilot.ScorecardCasingRecovery.test_canonical_github_repo_normalizes_variants_and_rejects_malformed) ... ok
+test_canonical_retry_validation_rejects_mismatch_malformed_or_failed_responses (test_pilot.ScorecardCasingRecovery.test_canonical_retry_validation_rejects_mismatch_malformed_or_failed_responses) ... ok
+test_current_or_newer_lowercase_ok_keeps_initial_when_canonical_is_not_newer (test_pilot.ScorecardCasingRecovery.test_current_or_newer_lowercase_ok_keeps_initial_when_canonical_is_not_newer) ... ok
+test_different_repository_or_host_does_not_retry (test_pilot.ScorecardCasingRecovery.test_different_repository_or_host_does_not_retry) ... ok
+test_equivalent_github_urls_share_normalized_lookup_and_mixed_case_falls_back_to_canonical (test_pilot.ScorecardCasingRecovery.test_equivalent_github_urls_share_normalized_lookup_and_mixed_case_falls_back_to_canonical) ... ok
+test_fetch_scorecard_rejects_malformed_url_and_mismatched_initial_repo (test_pilot.ScorecardCasingRecovery.test_fetch_scorecard_rejects_malformed_url_and_mismatched_initial_repo) ... ok
+test_fetch_scorecard_reuses_cached_http_responses_without_refetching (test_pilot.ScorecardCasingRecovery.test_fetch_scorecard_reuses_cached_http_responses_without_refetching) ... ok
+test_get_project_failure_preserves_not_found_without_retry (test_pilot.ScorecardCasingRecovery.test_get_project_failure_preserves_not_found_without_retry) ... ok
+test_get_project_without_original_repository_name_skips_retry (test_pilot.ScorecardCasingRecovery.test_get_project_without_original_repository_name_skips_retry) ... ok
+test_identical_casing_does_not_retry_scorecard (test_pilot.ScorecardCasingRecovery.test_identical_casing_does_not_retry_scorecard) ... ok
+test_invalid_initial_with_unavailable_get_project_skips_identical_retry_only (test_pilot.ScorecardCasingRecovery.test_invalid_initial_with_unavailable_get_project_skips_identical_retry_only) ... ok
+test_lowercase_404_recovers_with_original_casing_and_ignores_get_project_score (test_pilot.ScorecardCasingRecovery.test_lowercase_404_recovers_with_original_casing_and_ignores_get_project_score) ... ok
+test_lowercase_lookup_succeeds_without_recovery (test_pilot.ScorecardCasingRecovery.test_lowercase_lookup_succeeds_without_recovery) ... ok
+test_non_404_scorecard_error_does_not_trigger_recovery (test_pilot.ScorecardCasingRecovery.test_non_404_scorecard_error_does_not_trigger_recovery) ... ok
+test_ok_initial_with_unavailable_get_project_preserves_initial_without_retry (test_pilot.ScorecardCasingRecovery.test_ok_initial_with_unavailable_get_project_preserves_initial_without_retry) ... ok
+test_retry_also_returns_404_preserves_unknown_and_both_outcomes (test_pilot.ScorecardCasingRecovery.test_retry_also_returns_404_preserves_unknown_and_both_outcomes) ... ok
+test_stale_lowercase_ok_recovers_newer_canonical_result (test_pilot.ScorecardCasingRecovery.test_stale_lowercase_ok_recovers_newer_canonical_result) ... ok
+test_analyze_blocks_ambiguous_or_contradictory_mappings_and_preserves_monorepo (test_pilot.SourceMappingAmbiguity.test_analyze_blocks_ambiguous_or_contradictory_mappings_and_preserves_monorepo) ... ok
+test_distinguishes_verified_inferred_ambiguous_conflicting_invalid_and_missing (test_pilot.SourceMappingAmbiguity.test_distinguishes_verified_inferred_ambiguous_conflicting_invalid_and_missing) ... ok
+test_inferred_mapping_with_prepopulated_scorecard_never_attributes_verified_scorecard (test_pilot.SourceMappingAmbiguity.test_inferred_mapping_with_prepopulated_scorecard_never_attributes_verified_scorecard) ... ok
+test_legacy_mapped_and_unverified_candidates_fail_allow_inferred_false_and_collect_skips_scorecard (test_pilot.SourceMappingAmbiguity.test_legacy_mapped_and_unverified_candidates_fail_allow_inferred_false_and_collect_skips_scorecard) ... Collecting graph: pkg:npm/inferred-pkg@1.0.0
+Collecting distribution metadata: 2 package versions
+Saved 1 graphs, 2 package versions, 1 repository lookups
+ok
+test_legacy_mapped_without_provenance_preserves_observations_and_flags_non_verified_status (test_pilot.SourceMappingAmbiguity.test_legacy_mapped_without_provenance_preserves_observations_and_flags_non_verified_status) ... ok
+test_mixed_verified_and_inferred_dependencies_preserve_observations_and_isolate_attribution (test_pilot.SourceMappingAmbiguity.test_mixed_verified_and_inferred_dependencies_preserve_observations_and_isolate_attribution) ... ok
+test_verified_mapping_with_valid_scorecard_attributes_verified_evidence (test_pilot.SourceMappingAmbiguity.test_verified_mapping_with_valid_scorecard_attributes_verified_evidence) ... ok
+test_ecosystem_rules_qualifiers_subpaths_and_error_states (test_pilot.SyftPurlNormalization.test_ecosystem_rules_qualifiers_subpaths_and_error_states) ... ok
+test_match_syft_purl_distinguishes_exact_canonical_ambiguous_invalid_and_missing (test_pilot.SyftPurlNormalization.test_match_syft_purl_distinguishes_exact_canonical_ambiguous_invalid_and_missing) ... ok
+
+----------------------------------------------------------------------
+Ran 148 tests in 0.152s
+
+OK
+EXIT_UNITTEST=0
+
+$ python3 -m compileall -q research/inherited-risk
+EXIT_COMPILEALL=0
+
+$ git diff --check
+EXIT_DIFF_CHECK=0
+
+--- research/inherited-risk/example/analysis.json	2026-12-14 01:59:01.041140843 +0530
++++ /tmp/wg-bear-e6e322d-example/analysis.json	2026-12-14 02:04:18.596267738 +0530
+@@ -199,6 +199,162 @@
+     "unavailable_dependency_graphs": 0
+   },
+   "max_depth": null,
++  "methodology_audit": {
++    "denominators": {
++      "dependency_observations": {
++        "complete_graph_observations": 77,
++        "denominator": 77,
++        "partial_graph_observations": 0,
++        "unit": "eligible_dependency_observations"
++      },
++      "depth_distribution": {
++        "1": {
++          "complete_osv_matched_observations": 0,
++          "complete_osv_observations": 38,
++          "dependency_observations": 38,
++          "incomplete_osv_observations": 0,
++          "unique_dependency_versions": 38,
++          "unknown_osv_observations": 0
++        },
++        "2": {
++          "complete_osv_matched_observations": 0,
++          "complete_osv_observations": 18,
++          "dependency_observations": 18,
++          "incomplete_osv_observations": 0,
++          "unique_dependency_versions": 18,
++          "unknown_osv_observations": 0
++        },
++        "3": {
++          "complete_osv_matched_observations": 0,
++          "complete_osv_observations": 7,
++          "dependency_observations": 7,
++          "incomplete_osv_observations": 0,
++          "unique_dependency_versions": 7,
++          "unknown_osv_observations": 0
++        },
++        "4": {
++          "complete_osv_matched_observations": 0,
++          "complete_osv_observations": 2,
++          "dependency_observations": 2,
++          "incomplete_osv_observations": 0,
++          "unique_dependency_versions": 2,
++          "unknown_osv_observations": 0
++        },
++        "5": {
++          "complete_osv_matched_observations": 0,
++          "complete_osv_observations": 11,
++          "dependency_observations": 11,
++          "incomplete_osv_observations": 0,
++          "unique_dependency_versions": 11,
++          "unknown_osv_observations": 0
++        },
++        "6": {
++          "complete_osv_matched_observations": 0,
++          "complete_osv_observations": 1,
++          "dependency_observations": 1,
++          "incomplete_osv_observations": 0,
++          "unique_dependency_versions": 1,
++          "unknown_osv_observations": 0
++        }
++      },
++      "graph_availability": {
++        "complete": 3,
++        "denominator": 3,
++        "partial": 0,
++        "unavailable_or_excluded": 0,
++        "unit": "unique_root_packages"
++      },
++      "scorecard_coverage": {
++        "denominator": 77,
++        "exploratory_inferred_excluded": {
++          "repositories": 0,
++          "unit": "unique_inferred_mapped_dependency_repositories_excluded_from_verified_attribution",
++          "with_prepopulated_scorecard": 0
++        },
++        "including_root_depth_0": {
++          "denominator": 80,
++          "unit": "unique_usable_mapped_repositories_depth_0_to_max_depth",
++          "unknown_or_missing_scorecard": 21,
++          "verified_denominator": 14,
++          "verified_with_valid_scorecard": 10,
++          "with_valid_scorecard": 59
++        },
++        "legacy_unverified_only": {
++          "denominator": 65,
++          "unit": "unique_legacy_mapped_dependency_repositories_depth_ge_1",
++          "unknown_or_missing_scorecard": 17,
++          "with_valid_scorecard": 48
++        },
++        "unit": "unique_usable_mapped_dependency_repositories_depth_ge_1",
++        "unknown_or_missing_scorecard": 21,
++        "verified_only": {
++          "denominator": 12,
++          "unit": "unique_verified_mapped_dependency_repositories_depth_ge_1",
++          "unknown_or_missing_scorecard": 4,
++          "with_valid_scorecard": 8
++        },
++        "with_valid_scorecard": 56
++      },
++      "vulnerability_evidence_coverage": {
++        "complete_ok": 77,
++        "denominator": 77,
++        "incomplete": 0,
++        "unit": "unique_eligible_dependency_versions",
++        "unknown": 0
++      },
++      "vulnerability_prevalence": {
++        "observation_level": {
++          "denominator_complete_osv_observations": 77,
++          "incomplete_osv_observations": 0,
++          "matched_complete": 0,
++          "matched_incomplete": 0,
++          "total_eligible_observations": 77,
++          "unknown_osv_observations": 0
++        },
++        "unique_version_level": {
++          "denominator_complete_osv_unique_versions": 77,
++          "incomplete_unique_versions": 0,
++          "matched_complete": 0,
++          "matched_incomplete": 0,
++          "total_unique_dependency_versions": 77,
++          "unknown_unique_versions": 0
++        }
++      }
++    },
++    "exclusions": {
++      "beyond_max_depth_nodes_excluded": 0,
++      "conflicting_roots": 0,
++      "dependency_observations_with_inferred_mapping_excluded_from_scorecard": 0,
++      "dependency_observations_with_legacy_mapped_status": 65,
++      "dependency_observations_with_verified_repo_mapping": 12,
++      "dependency_observations_without_usable_repo_mapping": 0,
++      "invalid_graphs": 0,
++      "partial_graph_roots_excluded_from_sensitivity": 0,
++      "unavailable_or_failed_roots": 0,
++      "unreachable_nodes_excluded": 0
++    },
++    "rules": {
++      "composite_security_score": false,
++      "depth_definition": "Shortest observed directed path from SELF node in deps.dev graph (0=root, 1=direct, >=2=transitive, None=unreachable excluded)",
++      "inferred_mapping_policy": "Explicit inferred mappings never produce verified Scorecard attribution in analysis, even if pre-populated Scorecards exist; legacy 'mapped' datasets replay historical observations with explicit legacy verification status.",
++      "max_depth": null,
++      "scorecard_coverage_scope": "Primary scorecard_coverage denominator includes verified and historical legacy 'mapped' dependency repositories (depth >= 1) while verified_only, legacy_unverified_only, and exploratory_inferred_excluded separate verified evidence from legacy unverified records and excluded inferred mappings; including_root_depth_0 includes depth=0 roots up to max_depth (matching checks_by_root_ecosystem).",
++      "unknown_treated_as_clean": false,
++      "version_identity_preserved": true
++    },
++    "shared_dependencies": [],
++    "units": {
++      "dependency_observations": 77,
++      "root_packages": 3,
++      "shared_dependency_versions": 0,
++      "unique_dependency_packages": 77,
++      "unique_dependency_versions": 77,
++      "unique_exploratory_inferred_repositories": 0,
++      "unique_legacy_mapped_repositories": 65,
++      "unique_usable_mapped_repositories": 77,
++      "unique_verified_mapped_repositories": 12
++    }
++  },
+   "projects": [
+     {
+       "by_depth": {
+@@ -325,6 +481,21 @@
+     }
+   ],
+   "shared_observed_signals": [],
++  "source_mappings": {
++    "confidence_counts": {
++      "mapped": 80
++    },
++    "exploratory_inferred_repositories": [],
++    "many_to_one_shared_repositories": [],
++    "one_to_many_ambiguous_packages": [],
++    "status_counts": {
++      "mapped": 80
++    },
++    "verification_tier_counts": {
++      "legacy_unverified": 66,
++      "verified": 14
++    }
++  },
+   "threshold_sensitivity": [
+     {
+       "eligible_roots": 3,

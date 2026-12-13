@@ -1,0 +1,27 @@
+Target Repository: https://github.com/charantejguniganti/wg-bear
+Upstream PR: https://github.com/ossf/wg-bear/pull/40
+Branch: feature/depth-stratified-risk
+Commit SHA: e6e322d537c00ca1d0fdfc55d62ed509087bc4ba
+OS & Architecture: Linux 7.3.8-1-cachyos x86_64 GNU/Linux
+Python Version: Python 3.14.10
+Docker Version: Docker version 29.10.1, build c48360f51c
+Docker Compose Version: Docker Compose version 5.8.1
+GUAC Release: v1.1.0 (guacone version v1.1.0, official guac-postgres-compose.yaml)
+GUAC Compose Project: guac-e6e322d-val
+Pinned Images:
+  - ghcr.io/guacsec/guac:v1.1.0
+  - docker.io/library/postgres:16
+  - docker.io/library/nats:2.9.17-alpine
+
+Key Commands & Exit Codes:
+  - git clone --branch feature/depth-stratified-risk https://github.com/charantejguniganti/wg-bear.git <isolated-repo-dir> -> exit 0 (HEAD e6e322d537c00ca1d0fdfc55d62ed509087bc4ba)
+  - python3 -m unittest discover -s research/inherited-risk -p "test_*.py" -v -> exit 0 (Ran 148 tests in 0.152s - OK)
+  - python3 -m compileall -q research/inherited-risk -> exit 0
+  - git diff --check -> exit 0
+  - pilot.py analyze on copy of research/inherited-risk/example vs checked-in analysis.json -> diff non-zero due to added source_mappings and expanded coverage fields from commit 9b0237c
+  - Live OSV validation (Sections 3A, 3B, 3C) -> exit 0
+  - docker compose -p guac-e6e322d-val -f guac-postgres-compose.yaml up -d -> exit 0
+  - guac.py ingestion against http://127.0.0.1:8080/query -> exit 0 (verified: true)
+  - GraphQL CertifyVuln read-back before & after graphql recreation -> exit 0 (diff -u exit 0)
+  - psql SELECT id, time_scanned, document_ref FROM certify_vulns ORDER BY time_scanned; -> exit 0 (2 rows)
+  - docker compose -p guac-e6e322d-val -f guac-postgres-compose.yaml down -> exit 0

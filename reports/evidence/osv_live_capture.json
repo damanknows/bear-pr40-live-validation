@@ -1,0 +1,759 @@
+{
+  "section_3a_basic_live": {
+    "purl_mode_rounds": [
+      {
+        "round": 1,
+        "is_continuation": false,
+        "test_injected_failure": false,
+        "query_items": [
+          {
+            "purl": "pkg:pypi/requests@2.25.0"
+          },
+          {
+            "purl": "pkg:npm/lodash@4.17.15"
+          },
+          {
+            "purl": "pkg:npm/express@4.17.1"
+          },
+          {
+            "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.9.8"
+          }
+        ],
+        "page_tokens_sent_count": 0,
+        "http_status": 200,
+        "response_bytes": 5293,
+        "sha256": "c9b3d1250b4019c3d445a86542e818835cb04591eb9a5791c37a2f4714b66f36",
+        "collected_at": "2026-12-13T20:30:49.047580Z",
+        "error": null,
+        "per_entry_vuln_counts": [
+          8,
+          5,
+          2,
+          60
+        ],
+        "per_entry_has_token": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "per_entry_token_lengths": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "purl_mode_results": {
+      "pkg:pypi/requests@2.25.0": {
+        "status": "ok",
+        "advisory_count": 8,
+        "sample_ids": [
+          "GHSA-9hjg-9r4m-mvj7",
+          "GHSA-9wx4-h78v-vm56",
+          "GHSA-gc5v-m9x4-r6x2",
+          "GHSA-j8r2-6x86-q33q",
+          "PYSEC-2023-74"
+        ],
+        "all_ids": [
+          "GHSA-9hjg-9r4m-mvj7",
+          "GHSA-9wx4-h78v-vm56",
+          "GHSA-gc5v-m9x4-r6x2",
+          "GHSA-j8r2-6x86-q33q",
+          "PYSEC-2023-74",
+          "PYSEC-2026-1872",
+          "PYSEC-2026-1873",
+          "PYSEC-2026-2275"
+        ],
+        "has_page_evidence": false,
+        "has_advisory_evidence": false,
+        "evidence": {
+          "url": "https://api.osv.dev/v1/querybatch",
+          "final_url": "https://api.osv.dev/v1/querybatch",
+          "method": "POST",
+          "source": "api.osv.dev",
+          "collected_at": "2026-12-13T20:30:49.047580Z",
+          "http_status": 200,
+          "error": null,
+          "failure_kind": null,
+          "attempts": 1,
+          "redirect_chain": [],
+          "sha256": "c9b3d1250b4019c3d445a86542e818835cb04591eb9a5791c37a2f4714b66f36",
+          "response_file": "8cfb08540d8ff6df674eb920078297fea023f418ba7200e825b32fedeb283213.body"
+        }
+      },
+      "pkg:npm/lodash@4.17.15": {
+        "status": "ok",
+        "advisory_count": 5,
+        "sample_ids": [
+          "GHSA-29mw-wpgm-hmr9",
+          "GHSA-35jh-r3h4-6jhm",
+          "GHSA-p6mc-m468-83gw",
+          "GHSA-r5fr-rjxr-66jc",
+          "GHSA-xxjr-mmjv-4gpg"
+        ],
+        "all_ids": [
+          "GHSA-29mw-wpgm-hmr9",
+          "GHSA-35jh-r3h4-6jhm",
+          "GHSA-p6mc-m468-83gw",
+          "GHSA-r5fr-rjxr-66jc",
+          "GHSA-xxjr-mmjv-4gpg"
+        ],
+        "has_page_evidence": false,
+        "has_advisory_evidence": false,
+        "evidence": {
+          "url": "https://api.osv.dev/v1/querybatch",
+          "final_url": "https://api.osv.dev/v1/querybatch",
+          "method": "POST",
+          "source": "api.osv.dev",
+          "collected_at": "2026-12-13T20:30:49.047580Z",
+          "http_status": 200,
+          "error": null,
+          "failure_kind": null,
+          "attempts": 1,
+          "redirect_chain": [],
+          "sha256": "c9b3d1250b4019c3d445a86542e818835cb04591eb9a5791c37a2f4714b66f36",
+          "response_file": "8cfb08540d8ff6df674eb920078297fea023f418ba7200e825b32fedeb283213.body"
+        }
+      },
+      "pkg:npm/express@4.17.1": {
+        "status": "ok",
+        "advisory_count": 2,
+        "sample_ids": [
+          "GHSA-qw6h-vgh9-j6wx",
+          "GHSA-rv95-896h-c2vc"
+        ],
+        "all_ids": [
+          "GHSA-qw6h-vgh9-j6wx",
+          "GHSA-rv95-896h-c2vc"
+        ],
+        "has_page_evidence": false,
+        "has_advisory_evidence": false,
+        "evidence": {
+          "url": "https://api.osv.dev/v1/querybatch",
+          "final_url": "https://api.osv.dev/v1/querybatch",
+          "method": "POST",
+          "source": "api.osv.dev",
+          "collected_at": "2026-12-13T20:30:49.047580Z",
+          "http_status": 200,
+          "error": null,
+          "failure_kind": null,
+          "attempts": 1,
+          "redirect_chain": [],
+          "sha256": "c9b3d1250b4019c3d445a86542e818835cb04591eb9a5791c37a2f4714b66f36",
+          "response_file": "8cfb08540d8ff6df674eb920078297fea023f418ba7200e825b32fedeb283213.body"
+        }
+      },
+      "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.9.8": {
+        "status": "ok",
+        "advisory_count": 60,
+        "sample_ids": [
+          "GHSA-27xj-rqx5-2255",
+          "GHSA-288c-cq4h-88gq",
+          "GHSA-4w82-r329-3q67",
+          "GHSA-57j2-w4cx-62h2",
+          "GHSA-58pp-9c76-5625"
+        ],
+        "all_ids": null,
+        "has_page_evidence": false,
+        "has_advisory_evidence": false,
+        "evidence": {
+          "url": "https://api.osv.dev/v1/querybatch",
+          "final_url": "https://api.osv.dev/v1/querybatch",
+          "method": "POST",
+          "source": "api.osv.dev",
+          "collected_at": "2026-12-13T20:30:49.047580Z",
+          "http_status": 200,
+          "error": null,
+          "failure_kind": null,
+          "attempts": 1,
+          "redirect_chain": [],
+          "sha256": "c9b3d1250b4019c3d445a86542e818835cb04591eb9a5791c37a2f4714b66f36",
+          "response_file": "8cfb08540d8ff6df674eb920078297fea023f418ba7200e825b32fedeb283213.body"
+        }
+      }
+    },
+    "package_keys_mode_rounds": [
+      {
+        "round": 1,
+        "is_continuation": false,
+        "test_injected_failure": false,
+        "query_items": [
+          {
+            "name": "express",
+            "ecosystem": "npm"
+          },
+          {
+            "name": "lodash",
+            "ecosystem": "npm"
+          },
+          {
+            "name": "requests",
+            "ecosystem": "PyPI"
+          }
+        ],
+        "page_tokens_sent_count": 0,
+        "http_status": 200,
+        "response_bytes": 1081,
+        "sha256": "efc42eee2f54cfc730848642176efa00328bb5919884c514c76c0073221c97e8",
+        "collected_at": "2026-12-13T20:30:49.947627Z",
+        "error": null,
+        "per_entry_vuln_counts": [
+          2,
+          5,
+          8
+        ],
+        "per_entry_has_token": [
+          false,
+          false,
+          false
+        ],
+        "per_entry_token_lengths": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "package_keys_mode_counts": {
+      "pkg:npm/express@4.17.1": 2,
+      "pkg:npm/lodash@4.17.15": 5,
+      "pkg:pypi/requests@2.25.0": 8
+    }
+  },
+  "section_3b_live_pagination": {
+    "queries": [
+      "pkg:deb/debian/chromium@90.0.4430.212-1",
+      "pkg:pypi/requests@2.25.0"
+    ],
+    "rounds": [
+      {
+        "round": 1,
+        "is_continuation": false,
+        "test_injected_failure": false,
+        "query_items": [
+          {
+            "purl": "pkg:deb/debian/chromium@90.0.4430.212-1"
+          },
+          {
+            "purl": "pkg:pypi/requests@2.25.0"
+          }
+        ],
+        "page_tokens_sent_count": 0,
+        "http_status": 200,
+        "response_bytes": 72071,
+        "sha256": "46ec785a7f1537aba3fed09b6a46cf13ee74557c66c32a5f11a9262e630b2ab6",
+        "collected_at": "2026-12-13T20:30:54.004217Z",
+        "error": null,
+        "per_entry_vuln_counts": [
+          1000,
+          8
+        ],
+        "per_entry_has_token": [
+          true,
+          false
+        ],
+        "per_entry_token_lengths": [
+          271,
+          0
+        ]
+      },
+      {
+        "round": 2,
+        "is_continuation": true,
+        "test_injected_failure": false,
+        "query_items": [
+          {
+            "purl": "pkg:deb/debian/chromium@90.0.4430.212-1"
+          }
+        ],
+        "page_tokens_sent_count": 1,
+        "http_status": 200,
+        "response_bytes": 72450,
+        "sha256": "e2adfdbdea1bbc43daa6bb4cb730cdf982441093b2070c0584a3cd078e80225c",
+        "collected_at": "2026-12-13T20:31:00.067096Z",
+        "error": null,
+        "per_entry_vuln_counts": [
+          1000
+        ],
+        "per_entry_has_token": [
+          true
+        ],
+        "per_entry_token_lengths": [
+          273
+        ]
+      },
+      {
+        "round": 3,
+        "is_continuation": true,
+        "test_injected_failure": false,
+        "query_items": [
+          {
+            "purl": "pkg:deb/debian/chromium@90.0.4430.212-1"
+          }
+        ],
+        "page_tokens_sent_count": 1,
+        "http_status": 200,
+        "response_bytes": 73097,
+        "sha256": "9f9f034d22f81199a641389fc011214b23b1a9a3cac8f297a0f5036da176ef2c",
+        "collected_at": "2026-12-13T20:31:06.073354Z",
+        "error": null,
+        "per_entry_vuln_counts": [
+          1000
+        ],
+        "per_entry_has_token": [
+          true
+        ],
+        "per_entry_token_lengths": [
+          278
+        ]
+      },
+      {
+        "round": 4,
+        "is_continuation": true,
+        "test_injected_failure": false,
+        "query_items": [
+          {
+            "purl": "pkg:deb/debian/chromium@90.0.4430.212-1"
+          }
+        ],
+        "page_tokens_sent_count": 1,
+        "http_status": 200,
+        "response_bytes": 72638,
+        "sha256": "1156140af4a974be7e5000bc9e0bdf8027b17e609cc9acfb1714d44ed2ae5f2f",
+        "collected_at": "2026-12-13T20:31:12.299343Z",
+        "error": null,
+        "per_entry_vuln_counts": [
+          1000
+        ],
+        "per_entry_has_token": [
+          true
+        ],
+        "per_entry_token_lengths": [
+          273
+        ]
+      },
+      {
+        "round": 5,
+        "is_continuation": true,
+        "test_injected_failure": false,
+        "query_items": [
+          {
+            "purl": "pkg:deb/debian/chromium@90.0.4430.212-1"
+          }
+        ],
+        "page_tokens_sent_count": 1,
+        "http_status": 200,
+        "response_bytes": 71954,
+        "sha256": "cc3a6e5daf7322bba81366924b2a375e55b68a7a1b3fe7972b3df9b84b76666b",
+        "collected_at": "2026-12-13T20:31:21.061934Z",
+        "error": null,
+        "per_entry_vuln_counts": [
+          1000
+        ],
+        "per_entry_has_token": [
+          true
+        ],
+        "per_entry_token_lengths": [
+          273
+        ]
+      },
+      {
+        "round": 6,
+        "is_continuation": true,
+        "test_injected_failure": false,
+        "query_items": [
+          {
+            "purl": "pkg:deb/debian/chromium@90.0.4430.212-1"
+          }
+        ],
+        "page_tokens_sent_count": 1,
+        "http_status": 200,
+        "response_bytes": 58387,
+        "sha256": "80ecbaabac8b6170bc654d31a3a176afc97c93c9a2a27a71ea12eda352bfc6da",
+        "collected_at": "2026-12-13T20:31:25.285650Z",
+        "error": null,
+        "per_entry_vuln_counts": [
+          849
+        ],
+        "per_entry_has_token": [
+          false
+        ],
+        "per_entry_token_lengths": [
+          0
+        ]
+      }
+    ],
+    "target_status": "ok",
+    "target_ids_count": 5849,
+    "target_unique_ids_count": 5849,
+    "target_ids_sorted": true,
+    "page_evidence_count": 6,
+    "page_evidence": [
+      {
+        "url": "https://api.osv.dev/v1/querybatch",
+        "final_url": "https://api.osv.dev/v1/querybatch",
+        "method": "POST",
+        "source": "api.osv.dev",
+        "collected_at": "2026-12-13T20:30:54.004217Z",
+        "http_status": 200,
+        "error": null,
+        "failure_kind": null,
+        "attempts": 1,
+        "redirect_chain": [],
+        "sha256": "46ec785a7f1537aba3fed09b6a46cf13ee74557c66c32a5f11a9262e630b2ab6",
+        "response_file": "fb5733b470c4a15868648755492b53acb526ceb82dd936a63df9e15cf936a7e7.body"
+      },
+      {
+        "url": "https://api.osv.dev/v1/querybatch",
+        "final_url": "https://api.osv.dev/v1/querybatch",
+        "method": "POST",
+        "source": "api.osv.dev",
+        "collected_at": "2026-12-13T20:31:00.067096Z",
+        "http_status": 200,
+        "error": null,
+        "failure_kind": null,
+        "attempts": 1,
+        "redirect_chain": [],
+        "sha256": "e2adfdbdea1bbc43daa6bb4cb730cdf982441093b2070c0584a3cd078e80225c",
+        "response_file": "d7e5b044426e80475f2c56ce57d5c124cef5a1c9217a1c5e2a874e78d2dd9efa.body"
+      },
+      {
+        "url": "https://api.osv.dev/v1/querybatch",
+        "final_url": "https://api.osv.dev/v1/querybatch",
+        "method": "POST",
+        "source": "api.osv.dev",
+        "collected_at": "2026-12-13T20:31:06.073354Z",
+        "http_status": 200,
+        "error": null,
+        "failure_kind": null,
+        "attempts": 1,
+        "redirect_chain": [],
+        "sha256": "9f9f034d22f81199a641389fc011214b23b1a9a3cac8f297a0f5036da176ef2c",
+        "response_file": "1e3834d233191d12fd8a6729212ba859122967bc81b28ccf38497558c1ade2eb.body"
+      },
+      {
+        "url": "https://api.osv.dev/v1/querybatch",
+        "final_url": "https://api.osv.dev/v1/querybatch",
+        "method": "POST",
+        "source": "api.osv.dev",
+        "collected_at": "2026-12-13T20:31:12.299343Z",
+        "http_status": 200,
+        "error": null,
+        "failure_kind": null,
+        "attempts": 1,
+        "redirect_chain": [],
+        "sha256": "1156140af4a974be7e5000bc9e0bdf8027b17e609cc9acfb1714d44ed2ae5f2f",
+        "response_file": "1e57f50de79e67c6879d84aab825ca2deadbad2ee8e3e37dbfe0fce228c7c0f1.body"
+      },
+      {
+        "url": "https://api.osv.dev/v1/querybatch",
+        "final_url": "https://api.osv.dev/v1/querybatch",
+        "method": "POST",
+        "source": "api.osv.dev",
+        "collected_at": "2026-12-13T20:31:21.061934Z",
+        "http_status": 200,
+        "error": null,
+        "failure_kind": null,
+        "attempts": 1,
+        "redirect_chain": [],
+        "sha256": "cc3a6e5daf7322bba81366924b2a375e55b68a7a1b3fe7972b3df9b84b76666b",
+        "response_file": "93fedbcd8c7f9c7208050d6020ecff3bb63d2cdf29140827ee2090e4696e927b.body"
+      },
+      {
+        "url": "https://api.osv.dev/v1/querybatch",
+        "final_url": "https://api.osv.dev/v1/querybatch",
+        "method": "POST",
+        "source": "api.osv.dev",
+        "collected_at": "2026-12-13T20:31:25.285650Z",
+        "http_status": 200,
+        "error": null,
+        "failure_kind": null,
+        "attempts": 1,
+        "redirect_chain": [],
+        "sha256": "80ecbaabac8b6170bc654d31a3a176afc97c93c9a2a27a71ea12eda352bfc6da",
+        "response_file": "9f375984359a606137ccf488a083841ed080494ba14b864381b8b507fded333d.body"
+      }
+    ],
+    "advisory_evidence_count": 5849,
+    "advisories_per_page_sha256": {
+      "46ec785a7f1537aba3fed09b6a46cf13ee74557c66c32a5f11a9262e630b2ab6": 1000,
+      "e2adfdbdea1bbc43daa6bb4cb730cdf982441093b2070c0584a3cd078e80225c": 1000,
+      "9f9f034d22f81199a641389fc011214b23b1a9a3cac8f297a0f5036da176ef2c": 1000,
+      "1156140af4a974be7e5000bc9e0bdf8027b17e609cc9acfb1714d44ed2ae5f2f": 1000,
+      "cc3a6e5daf7322bba81366924b2a375e55b68a7a1b3fe7972b3df9b84b76666b": 1000,
+      "80ecbaabac8b6170bc654d31a3a176afc97c93c9a2a27a71ea12eda352bfc6da": 849
+    },
+    "sample_advisories_by_page": [
+      {
+        "id": "DEBIAN-CVE-2021-30521",
+        "evidence": {
+          "url": "https://api.osv.dev/v1/querybatch",
+          "final_url": "https://api.osv.dev/v1/querybatch",
+          "method": "POST",
+          "source": "api.osv.dev",
+          "collected_at": "2026-12-13T20:30:54.004217Z",
+          "http_status": 200,
+          "error": null,
+          "failure_kind": null,
+          "attempts": 1,
+          "redirect_chain": [],
+          "sha256": "46ec785a7f1537aba3fed09b6a46cf13ee74557c66c32a5f11a9262e630b2ab6",
+          "response_file": "fb5733b470c4a15868648755492b53acb526ceb82dd936a63df9e15cf936a7e7.body"
+        }
+      },
+      {
+        "id": "DEBIAN-CVE-2024-6989",
+        "evidence": {
+          "url": "https://api.osv.dev/v1/querybatch",
+          "final_url": "https://api.osv.dev/v1/querybatch",
+          "method": "POST",
+          "source": "api.osv.dev",
+          "collected_at": "2026-12-13T20:31:00.067096Z",
+          "http_status": 200,
+          "error": null,
+          "failure_kind": null,
+          "attempts": 1,
+          "redirect_chain": [],
+          "sha256": "e2adfdbdea1bbc43daa6bb4cb730cdf982441093b2070c0584a3cd078e80225c",
+          "response_file": "d7e5b044426e80475f2c56ce57d5c124cef5a1c9217a1c5e2a874e78d2dd9efa.body"
+        }
+      },
+      {
+        "id": "DEBIAN-CVE-2026-11238",
+        "evidence": {
+          "url": "https://api.osv.dev/v1/querybatch",
+          "final_url": "https://api.osv.dev/v1/querybatch",
+          "method": "POST",
+          "source": "api.osv.dev",
+          "collected_at": "2026-12-13T20:31:06.073354Z",
+          "http_status": 200,
+          "error": null,
+          "failure_kind": null,
+          "attempts": 1,
+          "redirect_chain": [],
+          "sha256": "9f9f034d22f81199a641389fc011214b23b1a9a3cac8f297a0f5036da176ef2c",
+          "response_file": "1e3834d233191d12fd8a6729212ba859122967bc81b28ccf38497558c1ade2eb.body"
+        }
+      },
+      {
+        "id": "DEBIAN-CVE-2026-130956",
+        "evidence": {
+          "url": "https://api.osv.dev/v1/querybatch",
+          "final_url": "https://api.osv.dev/v1/querybatch",
+          "method": "POST",
+          "source": "api.osv.dev",
+          "collected_at": "2026-12-13T20:31:12.299343Z",
+          "http_status": 200,
+          "error": null,
+          "failure_kind": null,
+          "attempts": 1,
+          "redirect_chain": [],
+          "sha256": "1156140af4a974be7e5000bc9e0bdf8027b17e609cc9acfb1714d44ed2ae5f2f",
+          "response_file": "1e57f50de79e67c6879d84aab825ca2deadbad2ee8e3e37dbfe0fce228c7c0f1.body"
+        }
+      },
+      {
+        "id": "DEBIAN-CVE-2026-17824",
+        "evidence": {
+          "url": "https://api.osv.dev/v1/querybatch",
+          "final_url": "https://api.osv.dev/v1/querybatch",
+          "method": "POST",
+          "source": "api.osv.dev",
+          "collected_at": "2026-12-13T20:31:21.061934Z",
+          "http_status": 200,
+          "error": null,
+          "failure_kind": null,
+          "attempts": 1,
+          "redirect_chain": [],
+          "sha256": "cc3a6e5daf7322bba81366924b2a375e55b68a7a1b3fe7972b3df9b84b76666b",
+          "response_file": "93fedbcd8c7f9c7208050d6020ecff3bb63d2cdf29140827ee2090e4696e927b.body"
+        }
+      },
+      {
+        "id": "DEBIAN-CVE-2026-8509",
+        "evidence": {
+          "url": "https://api.osv.dev/v1/querybatch",
+          "final_url": "https://api.osv.dev/v1/querybatch",
+          "method": "POST",
+          "source": "api.osv.dev",
+          "collected_at": "2026-12-13T20:31:25.285650Z",
+          "http_status": 200,
+          "error": null,
+          "failure_kind": null,
+          "attempts": 1,
+          "redirect_chain": [],
+          "sha256": "80ecbaabac8b6170bc654d31a3a176afc97c93c9a2a27a71ea12eda352bfc6da",
+          "response_file": "9f375984359a606137ccf488a083841ed080494ba14b864381b8b507fded333d.body"
+        }
+      }
+    ],
+    "sibling_requests": {
+      "status": "ok",
+      "ids_count": 8,
+      "ids": [
+        "GHSA-9hjg-9r4m-mvj7",
+        "GHSA-9wx4-h78v-vm56",
+        "GHSA-gc5v-m9x4-r6x2",
+        "GHSA-j8r2-6x86-q33q",
+        "PYSEC-2023-74",
+        "PYSEC-2026-1872",
+        "PYSEC-2026-1873",
+        "PYSEC-2026-2275"
+      ],
+      "evidence": {
+        "url": "https://api.osv.dev/v1/querybatch",
+        "final_url": "https://api.osv.dev/v1/querybatch",
+        "method": "POST",
+        "source": "api.osv.dev",
+        "collected_at": "2026-12-13T20:30:54.004217Z",
+        "http_status": 200,
+        "error": null,
+        "failure_kind": null,
+        "attempts": 1,
+        "redirect_chain": [],
+        "sha256": "46ec785a7f1537aba3fed09b6a46cf13ee74557c66c32a5f11a9262e630b2ab6",
+        "response_file": "fb5733b470c4a15868648755492b53acb526ceb82dd936a63df9e15cf936a7e7.body"
+      }
+    }
+  },
+  "section_3c_continuation_failure": {
+    "queries": [
+      "pkg:deb/debian/chromium@90.0.4430.212-1",
+      "pkg:pypi/requests@2.25.0"
+    ],
+    "rounds": [
+      {
+        "round": 1,
+        "is_continuation": false,
+        "test_injected_failure": false,
+        "query_items": [
+          {
+            "purl": "pkg:deb/debian/chromium@90.0.4430.212-1"
+          },
+          {
+            "purl": "pkg:pypi/requests@2.25.0"
+          }
+        ],
+        "page_tokens_sent_count": 0,
+        "http_status": 200,
+        "response_bytes": 72071,
+        "sha256": "46ec785a7f1537aba3fed09b6a46cf13ee74557c66c32a5f11a9262e630b2ab6",
+        "collected_at": "2026-12-13T20:31:32.409090Z",
+        "error": null,
+        "per_entry_vuln_counts": [
+          1000,
+          8
+        ],
+        "per_entry_has_token": [
+          true,
+          false
+        ],
+        "per_entry_token_lengths": [
+          271,
+          0
+        ]
+      },
+      {
+        "round": 2,
+        "is_continuation": true,
+        "test_injected_failure": true,
+        "query_items": [
+          {
+            "purl": "pkg:deb/debian/chromium@90.0.4430.212-1"
+          }
+        ],
+        "page_tokens_sent_count": 1,
+        "http_status": 503,
+        "response_bytes": 53,
+        "sha256": "a304e227753786437adaf70b266fd874f9b312c4c5f7fa6488359eb95229a5be",
+        "collected_at": "2026-12-13T20:32:00.000000Z",
+        "error": "HTTP 503"
+      }
+    ],
+    "target_record_keys": [
+      "advisory_evidence",
+      "evidence",
+      "ids",
+      "page_evidence",
+      "status"
+    ],
+    "target_status": "incomplete",
+    "target_ids_count": 1000,
+    "target_primary_evidence": {
+      "url": "https://api.osv.dev/v1/querybatch",
+      "final_url": "https://api.osv.dev/v1/querybatch",
+      "method": "POST",
+      "source": "api.osv.dev",
+      "collected_at": "2026-12-13T20:31:32.409090Z",
+      "http_status": 200,
+      "error": null,
+      "failure_kind": null,
+      "attempts": 1,
+      "redirect_chain": [],
+      "sha256": "46ec785a7f1537aba3fed09b6a46cf13ee74557c66c32a5f11a9262e630b2ab6",
+      "response_file": "fb5733b470c4a15868648755492b53acb526ceb82dd936a63df9e15cf936a7e7.body"
+    },
+    "target_page_evidence": [
+      {
+        "url": "https://api.osv.dev/v1/querybatch",
+        "final_url": "https://api.osv.dev/v1/querybatch",
+        "method": "POST",
+        "source": "api.osv.dev",
+        "collected_at": "2026-12-13T20:31:32.409090Z",
+        "http_status": 200,
+        "error": null,
+        "failure_kind": null,
+        "attempts": 1,
+        "redirect_chain": [],
+        "sha256": "46ec785a7f1537aba3fed09b6a46cf13ee74557c66c32a5f11a9262e630b2ab6",
+        "response_file": "fb5733b470c4a15868648755492b53acb526ceb82dd936a63df9e15cf936a7e7.body"
+      },
+      {
+        "url": "https://api.osv.dev/v1/querybatch",
+        "collected_at": "2026-12-13T20:32:00.000000Z",
+        "http_status": 503,
+        "error": "HTTP 503",
+        "sha256": "a304e227753786437adaf70b266fd874f9b312c4c5f7fa6488359eb95229a5be",
+        "response_file": "injected_503.body"
+      }
+    ],
+    "target_advisory_evidence_count": 1000,
+    "target_advisory_evidence_unique_shas": [
+      "46ec785a7f1537aba3fed09b6a46cf13ee74557c66c32a5f11a9262e630b2ab6"
+    ],
+    "primary_evidence_matches_page1": true,
+    "failed_sha_absent_from_primary_evidence": true,
+    "failed_sha_absent_from_advisory_evidence": true,
+    "failed_sha_present_in_page_evidence": true,
+    "sibling_requests": {
+      "status": "ok",
+      "ids_count": 8,
+      "ids": [
+        "GHSA-9hjg-9r4m-mvj7",
+        "GHSA-9wx4-h78v-vm56",
+        "GHSA-gc5v-m9x4-r6x2",
+        "GHSA-j8r2-6x86-q33q",
+        "PYSEC-2023-74",
+        "PYSEC-2026-1872",
+        "PYSEC-2026-1873",
+        "PYSEC-2026-2275"
+      ],
+      "evidence": {
+        "url": "https://api.osv.dev/v1/querybatch",
+        "final_url": "https://api.osv.dev/v1/querybatch",
+        "method": "POST",
+        "source": "api.osv.dev",
+        "collected_at": "2026-12-13T20:31:32.409090Z",
+        "http_status": 200,
+        "error": null,
+        "failure_kind": null,
+        "attempts": 1,
+        "redirect_chain": [],
+        "sha256": "46ec785a7f1537aba3fed09b6a46cf13ee74557c66c32a5f11a9262e630b2ab6",
+        "response_file": "fb5733b470c4a15868648755492b53acb526ceb82dd936a63df9e15cf936a7e7.body"
+      }
+    }
+  }
+}

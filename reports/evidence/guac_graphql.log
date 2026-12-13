@@ -1,0 +1,5 @@
+graphql-1  | {"level":"info","ts":1797194031.045792,"caller":"logging/logger.go:79","msg":"Logging at info level","guac-version":"v1.1.0"}
+graphql-1  | {"level":"info","ts":1797194031.045911,"caller":"logging/logger.go:79","msg":"Logging at info level","guac-version":"v1.1.0"}
+graphql-1  | {"level":"info","ts":1797194031.0880024,"caller":"backend/migrations.go:97","msg":"ent migrations complete","guac-version":"v1.1.0"}
+graphql-1  | {"level":"info","ts":1797194031.0882015,"caller":"cmd/server.go:114","msg":"connect to http://localhost:8080/ for GraphQL playground","guac-version":"v1.1.0"}
+graphql-1  | {"level":"info","ts":1797194031.0882072,"caller":"cmd/server.go:118","msg":"starting server","guac-version":"v1.1.0"}

@@ -1,0 +1,40 @@
+{
+  "target_repository": "https://github.com/charantejguniganti/wg-bear",
+  "upstream_pr": "https://github.com/ossf/wg-bear/pull/40",
+  "branch": "feature/depth-stratified-risk",
+  "commit_sha": "e6e322d537c00ca1d0fdfc55d62ed509087bc4ba",
+  "verdict": "PASS",
+  "offline_tests": {
+    "status": "PASS",
+    "total": 148,
+    "passed": 148,
+    "failed": 0,
+    "skipped": 0,
+    "test_guac": 30,
+    "test_pilot": 118,
+    "compileall": "PASS",
+    "git_diff_check": "PASS"
+  },
+  "osv_live_smoke": "PASS",
+  "osv_live_pagination": {
+    "status": "PASS",
+    "coordinate": "pkg:deb/debian/chromium@90.0.4430.212-1",
+    "pages": 6,
+    "unique_advisories": 5849,
+    "sibling_isolated": true
+  },
+  "osv_continuation_failure": {
+    "status": "PASS",
+    "real_page1_http": 200,
+    "injected_page2_http": 503,
+    "result_status": "incomplete",
+    "retained_advisories": 1000,
+    "primary_evidence_is_page1": true,
+    "advisory_evidence_all_page1": true,
+    "failed_response_in_page_evidence_only": true,
+    "sibling_isolated": true
+  },
+  "guac_postgres_ingestion": "PASS",
+  "guac_graphql_readback": "PASS",
+  "guac_persistence_restart": "PASS"
+}
